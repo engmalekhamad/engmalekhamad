@@ -13,7 +13,14 @@ I design machines, check them with calculation and simulation, and prepare the d
 
 ## Tools
 
-Siemens NX, Simcenter Nastran, Ansys Fluent, MATLAB/Simulink, SAM, SINUMERIK
+- **CAD and drawings:** Siemens NX, Autodesk Inventor, AutoCAD
+- **Simulation:** Simcenter Nastran, Abaqus, Ansys Fluent
+- **Mechanisms and systems:** SAM, MATLAB/Simulink
+- **Manufacturing:** Siemens SINUMERIK
+
+## Design skills
+
+Machine design, power transmission, gear design, hydraulic circuits, engineering tolerances, technical drawing
 
 ## Contact
 
