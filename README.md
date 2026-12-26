@@ -1,16 +1,20 @@
-## Hi there 👋
+# Malek Hamad
 
-<!--
-**engmalekhamad/engmalekhamad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Mechanical engineer**
 
-Here are some ideas to get you started:
+I design machines, check them with calculation and simulation, and prepare the drawings to build them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+- **Hydraulic scissor lift:** my engineering thesis, from mechanism to full drawing set
+- **Malek Scissor Lab:** a tool that compares cylinder positions and forces in a scissor lift. I defined the mechanism, equations and checks. The code was written with an AI tool.
+- **Loader hydraulics:** a circuit that stores the energy of the lowering arm
+- **Lift platform:** made lighter and stiffer with finite element analysis
+
+## Tools
+
+Siemens NX, Simcenter Nastran, Ansys Fluent, MATLAB/Simulink, SAM, SINUMERIK
+
+## Contact
+
+[malek.hamad@outlook.sa](mailto:malek.hamad@outlook.sa) | [LinkedIn](https://www.linkedin.com/in/malekhamad)
